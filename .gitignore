@@ -1,0 +1,9 @@
+.gradle/
+.idea/
+run/
+PvPBot_demo_policies.zip
+BeforePublishNotes.txt
+src/PythonTrainer/runs/*
+src/PythonTrainer/runs_*/
+src/PythonTrainer/figs_*/
+src/main/java/resources/assets/pvp_bot/
